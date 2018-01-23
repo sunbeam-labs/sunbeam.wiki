@@ -1,6 +1,8 @@
 # Sunbeam - Development Wiki
 
-This wiki focuses on development notes and other things of interest to contributors. For general usage and, please see [sunbeam.readthedocs.io](https://sunbeam.readthedocs.io)
+This wiki focuses on development notes and other things of interest to contributors. 
+
+For general usage, please see [sunbeam.readthedocs.io](https://sunbeam.readthedocs.io)
 
 ## Versioning, releases, and branches
 
