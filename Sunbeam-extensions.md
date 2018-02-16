@@ -1,6 +1,6 @@
 ## Structure
 
-An extension should have the following directory structure:
+An extension should have the following directory structure (see [sbx_example](https://github.com/sunbeam-labs/sbx_example)):
 
 - a file named `{extension}.rules` that will be directly "include"ed in the Sunbeam snakefile
 - (optionally) a file named `config.yml` that will be added to the user's config file
